@@ -98,8 +98,13 @@ export default function HeaderComp() {
                 </nav>
 
                 <div className="headerRight">
-                    <a onClick={() => { window.open("./RESUME.pdf") }} className="connectCta">
-                        <span>RESUME</span>
+                    <a
+                        href="https://www.linkedin.com/in/shadman-sohel/"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="connectCta"
+                    >
+                        <span>CONNECT</span>
                         <FiArrowUpRight className="ctaIcon" />
                     </a>
 
