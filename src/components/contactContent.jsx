@@ -42,7 +42,7 @@ export default function ContactContent() {
         {"CONTACT".split("").map((letter, index) => (
           <span
             className="letterAnimation"
-            key={`resume-${index}`}
+            key={`contact-${index}`}
             style={{ animationDelay: `${index * 0.1}s` }}
           >
             {letter}

@@ -1,6 +1,6 @@
 import { useState, useEffect } from "react";
 import { NavLink, useLocation } from "react-router-dom";
-import { FiArrowUpRight, FiFileText, FiMenu, FiX } from "react-icons/fi";
+import { FiArrowUpRight, FiMenu, FiX } from "react-icons/fi";
 import "../styles/header.css";
 
 export default function HeaderComp() {
@@ -80,14 +80,6 @@ export default function HeaderComp() {
                         </li>
                         <li>
                             <NavLink 
-                                to="/resume" 
-                                className={({ isActive }) => (isActive ? "navLink active" : "navLink")}
-                            >
-                                RESUME
-                            </NavLink>
-                        </li>
-                        <li>
-                            <NavLink 
                                 to="/contact" 
                                 className={({ isActive }) => (isActive ? "navLink active" : "navLink")}
                             >
@@ -148,22 +140,17 @@ export default function HeaderComp() {
                             </NavLink>
                         </li>
                         <li style={{ transitionDelay: "0.15s" }}>
-                            <NavLink to="/resume" onClick={closeMenu} className={({ isActive }) => (isActive ? "active" : "")}>
-                                <span className="navNum">03</span>
-                                <span className="navText">RESUME</span>
-                            </NavLink>
-                        </li>
-                        <li style={{ transitionDelay: "0.2s" }}>
                             <NavLink to="/contact" onClick={closeMenu} className={({ isActive }) => (isActive ? "active" : "")}>
-                                <span className="navNum">04</span>
+                                <span className="navNum">03</span>
                                 <span className="navText">CONTACT</span>
                             </NavLink>
                         </li>
                     </ul>
 
                     <div className="mobileNavFooter">
-                        <a href="./RESUME.pdf" target="_blank" rel="noopener noreferrer" className="mobileResumeBtn">
-                            <FiFileText /> View Resume PDF
+                        <a href="https://www.linkedin.com/in/shadman-sohel/" target="_blank" rel="noopener noreferrer" className="mobileConnectBtn">
+                            <span>CONNECT</span>
+                            <FiArrowUpRight className="ctaIcon" />
                         </a>
                     </div>
                 </div>
