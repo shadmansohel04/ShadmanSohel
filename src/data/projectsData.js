@@ -4,7 +4,7 @@ export const projects = [
         link: "https://milo-2gle.onrender.com/",
         name: "Milo",
         featured: true,
-        github: "https://github.com/shadmansohel04/Milo-mobile",
+        github: "https://github.com/shadmansohel04/Milo",
         youtube: "https://www.youtube.com/watch?v=PeS0i8cDijs",
         tech: [
             "React Native",
