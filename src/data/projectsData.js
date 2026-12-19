@@ -1,5 +1,23 @@
 export const projects = [
     {
+        img: "./MILO.png",
+        link: "https://milo-2gle.onrender.com/",
+        name: "Milo",
+        featured: true,
+        github: "https://github.com/shadmansohel04/Milo-mobile",
+        youtube: "https://www.youtube.com/watch?v=PeS0i8cDijs",
+        tech: [
+            "React Native",
+            "TypeScript",
+            "FastAPI",
+            "PostgreSQL",
+            "Plaid API",
+            "Google Gemini",
+            "Pydantic AI"
+        ],
+        desc: "Milo is an AI-powered personal finance advisor that brings every account, bill, and budget onto one page. Built with React Native, FastAPI, PostgreSQL, and Plaid, it features a Freeze Timer to curb impulse buys, self-healing budgets that rebalance automatically, and a real-time voice & text AI advisor."
+    },
+    {
         img: "./BITEME.png",
         link: "https://testflight.apple.com/join/arqBTEau",
         name: "Morsum",
@@ -18,7 +36,6 @@ export const projects = [
         img: "./FIGHTBATTLE.png",
         link: "https://hackthe6repo.onrender.com",
         name: "Battle Bites",
-        featured: true,
         github: "https://github.com/shadmansohel04/HackThe6Repo",
         devpost: "https://devpost.com/software/battle-bites?ref_content=my-projects-tab&ref_feature=my_projects",
         tech: [
